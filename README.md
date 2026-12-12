@@ -6,10 +6,10 @@
 
 
 <P align="center">
-<img src="https://files.catbox.moe/j2pfcn.jpg" width="100%">
+<img src="https://files.catbox.moe/uzdz2e.jpg" width="100%">
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=sealhead&color=d78756&label=pumpkins+:3"
+<img src="https://komarev.com/ghpvc/?username=sealhead&color=d78756&label=frends+:3"
 </p>
 
 <div align="center">
@@ -17,7 +17,7 @@
  
  i also dont mind being friend wink wink 
  
- please do not copy my ponies or roleplay w me
+ please do not roleplay w me
  
  english is not my first language, so expect grammar mistakes !
  

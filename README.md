@@ -29,7 +29,7 @@
  <p align="center">
   <a href="https://sealhead.straw.page">straw</a>
   𖤝
-  <a href="https://manzana.atabook.org">ata</a>
+  <a href="https://manzanas.atabook.org">ata</a>
   𖤝
   <a href="https://en.pronouns.page/@sealhead">pronouns</a>
 </p>

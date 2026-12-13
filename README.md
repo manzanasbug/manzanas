@@ -35,4 +35,4 @@
 </p>
 
 <p align="center">
-<img src="https://files.catbox.moe/ws4aok.gif" width="40">
+<img src="https://files.catbox.moe/qcg786.gif" width="40">
